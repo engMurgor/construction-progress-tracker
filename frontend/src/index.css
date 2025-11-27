@@ -1,0 +1,12 @@
+/* Global index.css — imports app-level styles */
+@import './App.css';
+@import './scaffold/styles.css';
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
